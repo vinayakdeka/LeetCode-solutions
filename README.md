@@ -127,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/vinayakdeka/LeetCode-solutions/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/vinayakdeka/LeetCode-solutions/tree/master/0204-count-primes) |
 | [0313-super-ugly-number](https://github.com/vinayakdeka/LeetCode-solutions/tree/master/0313-super-ugly-number) |
+| [0319-bulb-switcher](https://github.com/vinayakdeka/LeetCode-solutions/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/vinayakdeka/LeetCode-solutions/tree/master/0368-largest-divisible-subset) |
 | [0486-predict-the-winner](https://github.com/vinayakdeka/LeetCode-solutions/tree/master/0486-predict-the-winner) |
 | [0836-rectangle-overlap](https://github.com/vinayakdeka/LeetCode-solutions/tree/master/0836-rectangle-overlap) |
@@ -970,4 +971,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/vinayakdeka/LeetCode-solutions/tree/master/0347-top-k-frequent-elements) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/vinayakdeka/LeetCode-solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
